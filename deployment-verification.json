@@ -1,0 +1,24 @@
+{
+  "url": "https://misa.ing/",
+  "version": "4dd86747-6a44-43ef-ae1e-fda67697fdae",
+  "live_html_matches": true,
+  "live_assets_match": true,
+  "links": [
+    "https://superdollar.misa.ing/",
+    "https://liquidity.misa.ing/",
+    "https://bookbracket.misa.ing/",
+    "https://www.linkedin.com/in/misazhangsydney/",
+    "https://www.youtube.com/channel/UCNqGLubUmgy00uFghVz69CA",
+    "https://open.spotify.com/artist/5GRIrbLhVXPUMwmlW9Ltm2"
+  ],
+  "typecheck": "passed",
+  "build": "passed",
+  "dns": "Public DNS confirmed; HTTPS verified using resolved address because local DNS remains cached",
+  "background_resolution": "6000 × 3000",
+  "design": "Existing bilingual homepage; Super Dollar button added above Liquidity Unlocked and Book Bracket",
+  "project_order": [
+    "Super Dollar",
+    "Liquidity Unlocked",
+    "Book Bracket"
+  ]
+}
